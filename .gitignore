@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.venv/
+ENV/
+bin/
+lib/
+include/
+public/
+
+# Django-specific
+*.log
+*.pot
+*.mo
+*.sqlite3
+db.sqlite3
+local_settings.py
+media/                   # Exclude user-uploaded media files in production (if using cloud storage)
+static/                  # Exclude collected static files in production (if using cloud storage)
